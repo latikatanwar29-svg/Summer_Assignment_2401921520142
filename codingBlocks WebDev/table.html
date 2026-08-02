@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Timetable</title>
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f9f9f9;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #1f1d1d;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #da849f;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    tr:hover {
+      background-color: #ddd;
+    }
+  </style>
+</head>
+<body>
+  <h1>Weekly Timetable</h1>
+  <table border="2" cellpadding="10" cellspacing="10">
+    <tr bgcolor="#ffa3b1">
+        <th> Day </th>
+        <th>1 </th>
+        <th>2 </th>
+        <th>3 </th>
+        <th> </th>
+        <th colspan="2"> 4 </th>
+        <th colspan="2"> 5 </th>
+    </tr>
+    <tr>
+        <td> Mon </td>
+        <td> C++ </td>
+        <td> Html </td>
+        <td> Css </td>
+        <td rowspan="5">B<br><br>R<br><br>E<br><br>A<br><br>K</td>
+        <td colspan="2">Java </td>
+        <td colspan="2">C++ </td>
+    </tr>
+    <tr>
+        <td> Tues </td>
+        <td rowspan="3">Hindi </td>
+        <td colspan="2">Web Dev </td>
+        <td> C++ </td>
+        <td> Html </td>
+        <td> Css </td>
+        <td rowspan="2"> OS </td>
+    </tr>
+    <tr>
+        <td> Wed </td>
+        <td colspan="2">C++</td>
+        <td colspan="3">Django</td>
+    </tr>
+    <tr>
+        <td> Thur </td>
+        <td colspan="2">Java </td>
+        <td>English</td>
+        <td>Go</td>
+        <td colspan="2">Networks</td>
+    </tr>
+    <tr>
+        <td> Fri </td>
+        <td colspan="3">Data Science </td>
+        <td colspan="2">C++</td>
+        <td>Go</td>
+        <td>Python</td>
+    </tr>
+    <caption> Time table for 2nd year </caption>
+  </table>
+</body>
+</html>

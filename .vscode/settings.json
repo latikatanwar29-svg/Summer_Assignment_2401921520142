@@ -1,0 +1,42 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "files.associations": {
+        "c dsa": "c"
+    }
+}
+{
+    // Enable NeatSpace formatting on save (global)
+    "neatspace.enableOnSave": true,
+
+    // Global rules (can be overridden per-language)
+    "neatspace.rules": {
+        "spaceAroundOperators": true,
+        "operators": ["+", "-", "*", "/", "%", "=", "==", "!=", "<", ">", "<=", ">="],
+        "spaceAfterComma": true,
+        "spaceBeforeComma": false,
+        "spaceInsideParentheses": false,
+        "spaceInsideBrackets": false,
+        "spaceBeforeFunctionParen": false,
+        "spaceAfterSemicolon": true,
+        "normalizeIndentation": true,
+        "indentStyle": "space",   // "space" or "tab"
+        "indentSize": 4,
+        "maxConsecutiveBlankLines": 1
+    },
+
+    // Per-language override example for C++
+    "[cpp]": {
+        "neatspace.rules": {
+            "spaceInsideParentheses": false,
+            "spaceBeforeFunctionParen": false,
+            "indentSize": 4
+        }
+    },
+
+    // Optional: treat the extension as a document formatter
+    "neatspace.registerAsFormatter": true
+}

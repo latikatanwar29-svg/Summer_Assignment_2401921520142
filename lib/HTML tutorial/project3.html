@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .grid.container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            background-color: #f3219f;
+            padding: 10px;
+        }
+        .grid.item {
+            background-color: rgba(235, 218, 232, 0.8);
+            border: 1px solid rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            font-size: 30px;
+            text-align: center;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="grid container">
+        <div class ="grid item">A</div>
+        <div class ="grid item">B</div>
+        <div class ="grid item">C</div>
+        <div class ="grid item">D</div>
+    </div>
+    <!--code injected by line server-->
+    <script>
+    console.log("line-server code injection");
+    </script>
+</body>
+</html>

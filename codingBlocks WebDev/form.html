@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fun Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #3b3939;
+      color: rgb(249, 251, 252);
+      padding: 15px;
+      text-align: center;
+    }
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+    form {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    /* Inline groups */
+    .inline-group {
+      display: flex;
+      gap: 15px;
+      margin-top: 5px;
+    }
+    .inline-group label {
+      font-weight: normal;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      width: 48%;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .submit-btn {
+      background: #4CAF50;
+      color: white;
+    }
+    .reset-btn {
+      background: #f44336;
+      color: white;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎉 Student Portal Registration 🎉</h1>
+    <p>Fill out the fun form below 🚀</p>
+  </header>
+
+  <main>
+    <form action="/register" method="post">
+      <h2>Registration Form</h2>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+
+      <label>Gender</label>
+      <div class="inline-group">
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+      </div>
+
+      <label for="course">Select Course</label>
+      <select id="course" name="course">
+        <option value="cse">Computer Science</option>
+        <option value="ai">Artificial Intelligence</option>
+        <option value="ds">Data Science</option>
+        <option value="it">Information Technology</option>
+      </select>
+
+      <label>Interests</label>
+      <div class="inline-group">
+        <input type="checkbox" id="coding" name="interest" value="Coding">
+        <label for="coding">Coding 💻</label>
+        <input type="checkbox" id="sports" name="interest" value="Sports">
+        <label for="sports">Sports ⚽</label>
+        <input type="checkbox" id="music" name="interest" value="Music">
+        <label for="music">Music 🎵</label>
+        <input type="checkbox" id="fun" name="interest" value="Fun">
+        <label for="fun">Having Fun 🎉</label>
+      </div>
+
+      <label for="bio">Short Bio</label>
+      <textarea id="bio" name="bio" rows="3" placeholder="Tell us something fun about yourself..."></textarea>
+
+      <div style="display:flex; justify-content:space-between;">
+        <button type="submit" class="submit-btn">Register</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+  </main>
+   <footer>
+    <p>&copy; 2025 Student Portal | Designed by Latika</p>
+  </footer>
+</body>
+</html>
